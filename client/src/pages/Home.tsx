@@ -4,11 +4,11 @@ import { ArrowDown, ArrowUpRight, CircleDot, Feather, Sparkles } from "lucide-re
 import { useRef } from "react";
 
 const ASSETS = {
-  dawn: "/manus-storage/infyskill-dawn-silk_c0d144c1.jpg",
-  qutub: "/manus-storage/infyskill-qutub-minar_1e560d92.jpg",
-  gate: "/manus-storage/infyskill-india-gate_291f9750.jpg",
-  future: "/manus-storage/infyskill-future_3e95c900.jpg",
-  logo: "/manus-storage/infyskill-mark-clean_34f84b33.png",
+  dawn: "/dawn.jpg",
+  qutub: "/qutub.jpg",
+  gate: "/gate.jpg",
+  future: "/future.jpg",
+  logo: "/logo.png",
 };
 
 function Reveal({ children, className = "", delay = 0 }: { children: React.ReactNode; className?: string; delay?: number }) {
@@ -51,7 +51,7 @@ export default function Home() {
         <div className="hero-glow" />
         <div className="hero-orbit orbit-a" /><div className="hero-orbit orbit-b" />
         <div className="hero-video-bg" aria-hidden="true">
-          <video className="hero-video" src="/manus-storage/indi2_cc5a03ff.mp4" autoPlay loop muted playsInline preload="auto" />
+          <video className="hero-video" src="/indi2.mp4" autoPlay loop muted playsInline preload="auto" />
         </div>
         <div className="hero-copy">
           <Reveal><img src={ASSETS.logo} className="brand-logo" alt="InfySkill Software Solutions logo" /></Reveal>
